@@ -1,0 +1,35 @@
+{
+  "Version": 1,
+  "Name": null,
+  "PreventOtherInfos": true,
+  "Databases": [
+    {
+      "Name": "Baza główna",
+      "Address": "https://enova365.mojafirma.pl",
+      "Description": "",
+      "Category": "",
+      "Color": ""
+    },
+    {
+      "Name": "Testy konfiguracje",
+      "Address": "https://enova365.testowa.pl",
+      "Description": "",
+      "Category": "",
+      "Color": ""
+    },
+    {
+      "Name": "Oddział drugi",
+      "Address": "https://enova365.oddzial2.pl",
+      "Description": "",
+      "Category": "",
+      "Color": ""
+    },
+    {
+      "Name": "Oddział trzeci",
+      "Address": "https://enova365.oddzial3.pl",
+      "Description": "",
+      "Category": "",
+      "Color": ""
+    }
+  ]
+}
